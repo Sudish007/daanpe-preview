@@ -1,0 +1,33 @@
+{
+  "id": "./hi/",
+  "name": "दानपे",
+  "short_name": "दानपे",
+  "description": "दानपे भारत के लिए फंडरेज़िंग साइट है, जिसे दुनिया भर में कोई भी पढ़ सकता है। हर दान फंडरेज़र तक पहुँचता है। कोई प्लेटफ़ॉर्म शुल्क नहीं।",
+  "lang": "hi",
+  "dir": "ltr",
+  "start_url": "./hi/",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#00B964",
+  "background_color": "#FFFFFF",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
