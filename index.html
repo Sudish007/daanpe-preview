@@ -15,7 +15,7 @@
 <meta name="twitter:title" content="Daanpe: fundraising for India, open to all">
 <meta name="twitter:description" content="Daanpe is a fundraising site for India, open to readers everywhere. Every donation goes to the fundraiser. No platform fee.">
 <link rel="stylesheet" href="css/app.css">
-<link rel="preload" href="fonts/SourceSerif4-latin-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/NunitoSans-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Daanpe","url":"http://127.0.0.1:8787/","description":"Daanpe is a fundraising site for India, open to readers everywhere. Every donation goes to the fundraiser. No platform fee.","areaServed":"IN","knowsLanguage":["en","hi"]}</script>
 </head>
 <body>
@@ -23,7 +23,7 @@
 <div class="banner"><div class="wrap">Payments are not live. This is a test version. No real money moves, and campaigns marked SAMPLE are not real.</div></div>
 <div class="banner"><div class="wrap"><strong>Static design preview, donating is disabled.</strong></div></div>
 <header class="site-head"><div class="wrap">
-  <a class="brand" href="./" aria-label="Daanpe">Daan<span>pe</span></a>
+  <a class="brand" href="./" aria-label="Daanpe">Daanpe<span class="dot" aria-hidden="true"></span></a>
   <nav class="nav" aria-label="Main">
     <a href="how-it-works/">How it works</a>
     <a href="fundraisers/">Fundraisers</a>
@@ -35,14 +35,14 @@
     <a href="./" lang="en" hreflang="en" aria-current="true">English</a>
     <a href="hi/" lang="hi" hreflang="hi">हिन्दी</a>
   </div>
-  <a class="btn secondary only-md has-note" href="#" aria-disabled="true" title="Opens when payments go live">Start a fundraiser</a>
+  <a class="btn secondary only-md" href="#" aria-disabled="true" title="Opens when payments go live">Start a fundraiser</a>
 </div></header>
 <main id="main" class="pt-main">
 <section class="hero"><div class="wrap hero-grid"><div>
   <h1>Raise money for a person or a cause. Keep everything that is given.</h1>
   <p class="lead">Daanpe is a fundraising site for India, open to readers everywhere. Every donation goes to the fundraiser, whether or not the goal is reached. We charge no platform fee. The payment partner&#39;s fee is shown before anyone pays.</p>
   <div class="row">
-    <a class="btn has-note" href="#" aria-disabled="true" title="Opens when payments go live"><span>Start a fundraiser</span><span class="btn-note">Opens when payments go live</span></a>
+    <span class="btn-wrap"><a class="btn" href="#" aria-disabled="true" title="Opens when payments go live" aria-describedby="unavail-note-1">Start a fundraiser</a><span class="btn-note" id="unavail-note-1">Opens when payments go live</span></span>
     <a class="btn secondary" href="fundraisers/">See fundraisers</a>
   </div>
   <p class="hint">UPI first, then cards and netbanking. Hindi and English.</p>
