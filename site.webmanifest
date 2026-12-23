@@ -10,6 +10,41 @@
   "display": "standalone",
   "theme_color": "#00B964",
   "background_color": "#FFFFFF",
+  "shortcuts": [
+    {
+      "name": "Start a fundraiser",
+      "url": "./start",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Browse fundraisers",
+      "url": "./fundraisers",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "My dashboard",
+      "url": "./dashboard",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
   "icons": [
     {
       "src": "icons/icon-192.png",
