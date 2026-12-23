@@ -61,26 +61,29 @@
     <fieldset class="filter-set">
       <legend>फ़िल्टर</legend>
       <div class="filter-grid">
-        <div><label for="f-cat">श्रेणी</label><select id="f-cat" name="category"><option value="">सभी श्रेणियाँ</option><option value="medical">चिकित्सा</option><option value="education">शिक्षा</option><option value="ngo">NGO / दान संस्था</option><option value="animals">पशु</option><option value="disaster">आपदा राहत</option><option value="community">समुदाय</option><option value="memorial">स्मृति</option><option value="creative">रचनात्मक और अन्य</option></select></div>
+        <div><label for="f-cat">श्रेणी</label><select id="f-cat" name="category"><option value="">सभी श्रेणियाँ</option><option value="medical">चिकित्सा</option><option value="education">शिक्षा</option><option value="ngo">NGO / दान संस्था</option><option value="animals">पशु</option><option value="disaster">आपदा राहत</option><option value="community">समुदाय</option><option value="memorial">स्मृति</option><option value="children">बच्चे</option><option value="women_girls">महिलाएँ और बेटियाँ</option><option value="food_hunger">भोजन और भूख</option><option value="environment">पर्यावरण</option><option value="sports">खेल</option><option value="creative">रचनात्मक और अन्य</option></select></div>
         <div><label for="f-lang">भाषा</label><select id="f-lang" name="lang">
           <option value="">सभी भाषाएँ</option>
           <option value="en">English</option>
           <option value="hi">हिन्दी</option></select></div>
         <div><label for="f-sort">क्रम</label><select id="f-sort" name="sort">
-          <option value="newest" selected>सबसे नए</option>
-          <option value="updated">हाल में अपडेट किए गए</option></select></div>
+          <option value="newest" selected>सबसे नए</option><option value="updated">हाल में अपडेट किए गए</option><option value="trending">इस सप्ताह चर्चित</option><option value="most_supported">सबसे ज़्यादा समर्थन</option><option value="close_to_goal">लक्ष्य के क़रीब</option></select></div>
+        <div><label for="f-state">राज्य या केंद्र शासित प्रदेश</label><select id="f-state" name="state"><option value="">सभी राज्य</option><option value="AN">अंडमान और निकोबार द्वीपसमूह</option><option value="AP">आंध्र प्रदेश</option><option value="AR">अरुणाचल प्रदेश</option><option value="AS">असम</option><option value="BR">बिहार</option><option value="CH">चंडीगढ़</option><option value="CG">छत्तीसगढ़</option><option value="DH">दादरा और नगर हवेली तथा दमन और दीव</option><option value="DL">दिल्ली</option><option value="GA">गोवा</option><option value="GJ">गुजरात</option><option value="HR">हरियाणा</option><option value="HP">हिमाचल प्रदेश</option><option value="JK">जम्मू और कश्मीर</option><option value="JH">झारखंड</option><option value="KA">कर्नाटक</option><option value="KL">केरल</option><option value="LA">लद्दाख</option><option value="LD">लक्षद्वीप</option><option value="MP">मध्य प्रदेश</option><option value="MH">महाराष्ट्र</option><option value="MN">मणिपुर</option><option value="ML">मेघालय</option><option value="MZ">मिज़ोरम</option><option value="NL">नागालैंड</option><option value="OD">ओडिशा</option><option value="PY">पुदुचेरी</option><option value="PB">पंजाब</option><option value="RJ">राजस्थान</option><option value="SK">सिक्किम</option><option value="TN">तमिलनाडु</option><option value="TS">तेलंगाना</option><option value="TR">त्रिपुरा</option><option value="UP">उत्तर प्रदेश</option><option value="UK">उत्तराखंड</option><option value="WB">पश्चिम बंगाल</option></select></div>
+        <div><label for="f-city">शहर या कस्बा</label><input type="text" id="f-city" name="city" value="" maxlength="60" autocomplete="off"></div>
       </div>
+      <div class="check"><input type="checkbox" id="f-ending" name="ending" value="1"><label for="f-ending">7 दिन के भीतर समाप्त होने वाले</label></div>
       <div class="check"><input type="checkbox" id="f-ngo" name="ngo" value="1"><label for="f-ngo">सिर्फ़ सत्यापित NGO</label></div>
       <div class="row"><button class="btn secondary" type="submit" disabled>लागू करें</button></div>
     </fieldset>
   </form>
-  <nav aria-label="श्रेणी के अनुसार देखें"><ul class="sidenav tabs"><li><a href="../../hi/fundraisers/">चिकित्सा</a></li><li><a href="../../hi/fundraisers/">शिक्षा</a></li><li><a href="../../hi/fundraisers/">NGO / दान संस्था</a></li><li><a href="../../hi/fundraisers/">पशु</a></li><li><a href="../../hi/fundraisers/">आपदा राहत</a></li><li><a href="../../hi/fundraisers/">समुदाय</a></li><li><a href="../../hi/fundraisers/">स्मृति</a></li><li><a href="../../hi/fundraisers/">रचनात्मक और अन्य</a></li></ul></nav>
+  <nav aria-label="श्रेणी के अनुसार देखें"><ul class="sidenav tabs"><li><a href="../../hi/fundraisers/">चिकित्सा</a></li><li><a href="../../hi/fundraisers/">शिक्षा</a></li><li><a href="../../hi/fundraisers/">NGO / दान संस्था</a></li><li><a href="../../hi/fundraisers/">पशु</a></li><li><a href="../../hi/fundraisers/">आपदा राहत</a></li><li><a href="../../hi/fundraisers/">समुदाय</a></li><li><a href="../../hi/fundraisers/">स्मृति</a></li><li><a href="../../hi/fundraisers/">बच्चे</a></li><li><a href="../../hi/fundraisers/">महिलाएँ और बेटियाँ</a></li><li><a href="../../hi/fundraisers/">भोजन और भूख</a></li><li><a href="../../hi/fundraisers/">पर्यावरण</a></li><li><a href="../../hi/fundraisers/">खेल</a></li><li><a href="../../hi/fundraisers/">रचनात्मक और अन्य</a></li></ul></nav>
   <div class="list-grid c3"><article class="card result">
   
   <p class="tags"><span class="tag neutral">SAMPLE, असली अभियान नहीं</span> <span class="tag">रचनात्मक और अन्य</span> <span class="tag neutral">TEST</span></p>
   <h2><a href="../../hi/c/sample-creative-8/">[SAMPLE] Fictional short film printing costs</a></h2>
   <p class="muted mb-0">Sample Owner 8 की ओर से</p>
   <div><div class="progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="लक्ष्य की ओर प्रगति"><i class="w-0"></i></div><p class="small mt-2 mb-0">₹25,000 के लक्ष्य में से ₹200 जुटे · लक्ष्य का 0%</p></div>
+  
 </article>
 <article class="card result">
   
@@ -88,6 +91,7 @@
   <h2><a href="../../hi/c/sample-memorial-7/">[SAMPLE] Fictional memorial scholarship in memory of nobody</a></h2>
   <p class="muted mb-0">Sample Owner 7 की ओर से</p>
   <div><div class="progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="लक्ष्य की ओर प्रगति"><i class="w-0"></i></div><p class="small mt-2 mb-0">₹60,000 के लक्ष्य में से ₹400 जुटे · लक्ष्य का 0%</p></div>
+  
 </article>
 <article class="card result">
   
@@ -95,6 +99,7 @@
   <h2><a href="../../hi/c/sample-community-6/">[SAMPLE] Fictional ward playground fix-up</a></h2>
   <p class="muted mb-0">Sample Owner 6 की ओर से · Sample Ward</p>
   <div><div class="progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="लक्ष्य की ओर प्रगति"><i class="w-0"></i></div><p class="small mt-2 mb-0">₹40,000 के लक्ष्य में से ₹300 जुटे · लक्ष्य का 0%</p></div>
+  
 </article>
 <article class="card result">
   
@@ -102,6 +107,7 @@
   <h2><a href="../../hi/c/sample-disaster-5/">[SAMPLE] Fictional flood relief kits for a made-up village</a></h2>
   <p class="muted mb-0">Sample Owner 5 की ओर से · Sample Village</p>
   <div><div class="progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="लक्ष्य की ओर प्रगति"><i class="w-0"></i></div><p class="small mt-2 mb-0">₹80,000 के लक्ष्य में से ₹750 जुटे · लक्ष्य का 0%</p></div>
+  
 </article>
 <article class="card result">
   
@@ -109,6 +115,7 @@
   <h2><a href="../../hi/c/sample-animals-4/">[SAMPLE] Fictional shelter roof repair for street animals</a></h2>
   <p class="muted mb-0">Sample Owner 4 की ओर से</p>
   <div><div class="progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="लक्ष्य की ओर प्रगति"><i class="w-0"></i></div><p class="small mt-2 mb-0">₹30,000 के लक्ष्य में से ₹250 जुटे · लक्ष्य का 0%</p></div>
+  
 </article>
 <article class="card result">
   
@@ -116,6 +123,7 @@
   <h2><a href="../../hi/c/sample-ngo-3/">[SAMPLE] Fictional meals programme by a sample trust</a></h2>
   <p class="muted mb-0">[SAMPLE] Fictional Sunrise Trust की ओर से</p>
   <div><div class="progress" role="progressbar" aria-valuenow="1" aria-valuemin="0" aria-valuemax="100" aria-label="लक्ष्य की ओर प्रगति"><i class="w-0"></i></div><p class="small mt-2 mb-0">₹1,00,000 के लक्ष्य में से ₹1,000 जुटे · लक्ष्य का 1%</p></div>
+  
 </article>
 <article class="card result">
   
@@ -123,6 +131,7 @@
   <h2><a href="../../hi/c/sample-education-2/">[SAMPLE] Fictional books for a village school library</a></h2>
   <p class="muted mb-0">Sample Owner 2 की ओर से</p>
   <div><div class="progress" role="progressbar" aria-valuenow="1" aria-valuemin="0" aria-valuemax="100" aria-label="लक्ष्य की ओर प्रगति"><i class="w-0"></i></div><p class="small mt-2 mb-0">₹50,000 के लक्ष्य में से ₹500 जुटे · लक्ष्य का 1%</p></div>
+  
 </article>
 <article class="card result">
   
@@ -130,34 +139,39 @@
   <h2><a href="../../hi/c/sample-medical-1/">[SAMPLE] Fictional surgery fund for a made-up patient</a></h2>
   <p class="muted mb-0">Sample Owner 1 की ओर से · Sample City</p>
   <div><div class="progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="लक्ष्य की ओर प्रगति"><i class="w-0"></i></div><p class="small mt-2 mb-0">₹2,00,000 के लक्ष्य में से ₹1,500 जुटे · लक्ष्य का 0%</p></div>
+  
 </article>
 <article class="card result">
   
   <p class="tags"><span class="tag">चिकित्सा</span> <span class="tag neutral">TEST</span></p>
-  <h2><a href="../../hi/c/7jkb22e1-surgery-fund-for-a-sandbox-test-osm6c6s5/">Surgery fund for a sandbox test osm6c6s5</a></h2>
+  <h2><a href="../../hi/c/3vw78f3f-surgery-fund-for-a-sandbox-test-mwak31xn/">Surgery fund for a sandbox test mwak31xn</a></h2>
   <p class="muted mb-0">Dev user की ओर से · Pune</p>
   <div><div class="progress" role="progressbar" aria-valuenow="1" aria-valuemin="0" aria-valuemax="100" aria-label="लक्ष्य की ओर प्रगति"><i class="w-0"></i></div><p class="small mt-2 mb-0">₹50,000 के लक्ष्य में से ₹973.45 जुटे · लक्ष्य का 1%</p></div>
+  
 </article>
 <article class="card result">
   
   <p class="tags"><span class="tag">चिकित्सा</span> <span class="tag neutral">TEST</span></p>
-  <h2><a href="../../hi/c/7eqdkna9-surgery-fund-for-a-sandbox-test-1lv9e15s/">Surgery fund for a sandbox test 1lv9e15s</a></h2>
+  <h2><a href="../../hi/c/6jk7skt0-surgery-fund-for-a-sandbox-test-dss91o1q/">Surgery fund for a sandbox test dss91o1q</a></h2>
   <p class="muted mb-0">Dev user की ओर से · Pune</p>
   <div><div class="progress" role="progressbar" aria-valuenow="1" aria-valuemin="0" aria-valuemax="100" aria-label="लक्ष्य की ओर प्रगति"><i class="w-0"></i></div><p class="small mt-2 mb-0">₹50,000 के लक्ष्य में से ₹973.45 जुटे · लक्ष्य का 1%</p></div>
+  
 </article>
 <article class="card result">
   
   <p class="tags"><span class="tag">चिकित्सा</span> <span class="tag neutral">TEST</span></p>
-  <h2><a href="../../hi/c/nmwyf7ra-surgery-fund-for-a-sandbox-test-y0rkb0sa/">Surgery fund for a sandbox test y0rkb0sa</a></h2>
+  <h2><a href="../../hi/c/7mg5e2xk-surgery-fund-for-a-sandbox-test-pugwvm2m/">Surgery fund for a sandbox test pugwvm2m</a></h2>
   <p class="muted mb-0">Dev user की ओर से · Pune</p>
   <div><div class="progress" role="progressbar" aria-valuenow="1" aria-valuemin="0" aria-valuemax="100" aria-label="लक्ष्य की ओर प्रगति"><i class="w-0"></i></div><p class="small mt-2 mb-0">₹50,000 के लक्ष्य में से ₹973.45 जुटे · लक्ष्य का 1%</p></div>
+  
 </article>
 <article class="card result">
   
   <p class="tags"><span class="tag">चिकित्सा</span> <span class="tag neutral">TEST</span></p>
-  <h2><a href="../../hi/c/7v8sd98z-surgery-fund-for-a-sandbox-test-o4beyudc/">Surgery fund for a sandbox test o4beyudc</a></h2>
+  <h2><a href="../../hi/c/pzsp4cb0-surgery-fund-for-a-sandbox-test-tix3r7ja/">Surgery fund for a sandbox test tix3r7ja</a></h2>
   <p class="muted mb-0">Dev user की ओर से · Pune</p>
   <div><div class="progress" role="progressbar" aria-valuenow="1" aria-valuemin="0" aria-valuemax="100" aria-label="लक्ष्य की ओर प्रगति"><i class="w-0"></i></div><p class="small mt-2 mb-0">₹50,000 के लक्ष्य में से ₹973.45 जुटे · लक्ष्य का 1%</p></div>
+  
 </article></div><p class="mt-5"><a class="btn secondary" rel="next" href="../../hi/fundraisers/">और अभियान दिखाएँ</a></p>
 </div>
 </main>
@@ -167,14 +181,19 @@
     <a href="../../hi/how-it-works/">कैसे काम करता है</a><br>
     <a href="../../hi/fees/">शुल्क</a><br>
     <a href="../../hi/safety/">सुरक्षा</a><br>
+    <a href="../../hi/scam-awareness/">धोखाधड़ी से सावधानी</a><br>
     <a href="../../hi/content-policy/">सामग्री नीति</a><br>
-    <a href="../../hi/faq/">अक्सर पूछे जाने वाले सवाल</a>
+    <a href="../../hi/faq/">अक्सर पूछे जाने वाले सवाल</a><br>
+    <a href="../../hi/help/">सहायता केंद्र</a>
   </nav>
   <div>
     <a href="../../hi/terms/">शर्तें</a><br>
     <a href="../../hi/privacy/">निजता</a><br>
     <a href="../../hi/refund-policy/">रिफ़ंड नीति</a><br>
-    <a href="../../hi/grievance/">शिकायत संपर्क</a>
+    <a href="../../hi/cookie-policy/">कुकी नीति</a><br>
+    <a href="../../hi/accessibility/">सुगम्यता</a><br>
+    <a href="../../hi/grievance/">शिकायत संपर्क</a><br>
+      <a href="../../hi/contact/">हमसे संपर्क करें</a>
     <p>कानूनी पन्ने मसौदे हैं, वकील की समीक्षा बाकी है।</p>
   </div>
 </div></footer>

@@ -62,26 +62,29 @@
     <fieldset class="filter-set">
       <legend>Filters</legend>
       <div class="filter-grid">
-        <div><label for="f-cat">Category</label><select id="f-cat" name="category"><option value="">All categories</option><option value="medical">Medical</option><option value="education">Education</option><option value="ngo">NGO / charity</option><option value="animals">Animals</option><option value="disaster">Disaster relief</option><option value="community">Community</option><option value="memorial">Memorial</option><option value="creative">Creative and other</option></select></div>
+        <div><label for="f-cat">Category</label><select id="f-cat" name="category"><option value="">All categories</option><option value="medical">Medical</option><option value="education">Education</option><option value="ngo">NGO / charity</option><option value="animals">Animals</option><option value="disaster">Disaster relief</option><option value="community">Community</option><option value="memorial">Memorial</option><option value="children">Children</option><option value="women_girls">Women and girls</option><option value="food_hunger">Food and hunger</option><option value="environment">Environment</option><option value="sports">Sports</option><option value="creative">Creative and other</option></select></div>
         <div><label for="f-lang">Language</label><select id="f-lang" name="lang">
           <option value="">All languages</option>
           <option value="en">English</option>
           <option value="hi">हिन्दी</option></select></div>
         <div><label for="f-sort">Sort</label><select id="f-sort" name="sort">
-          <option value="newest" selected>Newest</option>
-          <option value="updated">Recently updated</option></select></div>
+          <option value="newest" selected>Newest</option><option value="updated">Recently updated</option><option value="trending">Trending this week</option><option value="most_supported">Most supported</option><option value="close_to_goal">Close to goal</option></select></div>
+        <div><label for="f-state">State or union territory</label><select id="f-state" name="state"><option value="">All states</option><option value="AN">Andaman and Nicobar Islands</option><option value="AP">Andhra Pradesh</option><option value="AR">Arunachal Pradesh</option><option value="AS">Assam</option><option value="BR">Bihar</option><option value="CH">Chandigarh</option><option value="CG">Chhattisgarh</option><option value="DH">Dadra and Nagar Haveli and Daman and Diu</option><option value="DL">Delhi</option><option value="GA">Goa</option><option value="GJ">Gujarat</option><option value="HR">Haryana</option><option value="HP">Himachal Pradesh</option><option value="JK">Jammu and Kashmir</option><option value="JH">Jharkhand</option><option value="KA">Karnataka</option><option value="KL">Kerala</option><option value="LA">Ladakh</option><option value="LD">Lakshadweep</option><option value="MP">Madhya Pradesh</option><option value="MH">Maharashtra</option><option value="MN">Manipur</option><option value="ML">Meghalaya</option><option value="MZ">Mizoram</option><option value="NL">Nagaland</option><option value="OD">Odisha</option><option value="PY">Puducherry</option><option value="PB">Punjab</option><option value="RJ">Rajasthan</option><option value="SK">Sikkim</option><option value="TN">Tamil Nadu</option><option value="TS">Telangana</option><option value="TR">Tripura</option><option value="UP">Uttar Pradesh</option><option value="UK">Uttarakhand</option><option value="WB">West Bengal</option></select></div>
+        <div><label for="f-city">City or town</label><input type="text" id="f-city" name="city" value="" maxlength="60" autocomplete="off"></div>
       </div>
+      <div class="check"><input type="checkbox" id="f-ending" name="ending" value="1"><label for="f-ending">Ending within 7 days</label></div>
       <div class="check"><input type="checkbox" id="f-ngo" name="ngo" value="1"><label for="f-ngo">Verified NGOs only</label></div>
       <div class="row"><button class="btn secondary" type="submit" disabled>Apply</button></div>
     </fieldset>
   </form>
-  <nav aria-label="Browse by category"><ul class="sidenav tabs"><li><a href="../fundraisers/">Medical</a></li><li><a href="../fundraisers/">Education</a></li><li><a href="../fundraisers/">NGO / charity</a></li><li><a href="../fundraisers/">Animals</a></li><li><a href="../fundraisers/">Disaster relief</a></li><li><a href="../fundraisers/">Community</a></li><li><a href="../fundraisers/">Memorial</a></li><li><a href="../fundraisers/">Creative and other</a></li></ul></nav>
+  <nav aria-label="Browse by category"><ul class="sidenav tabs"><li><a href="../fundraisers/">Medical</a></li><li><a href="../fundraisers/">Education</a></li><li><a href="../fundraisers/">NGO / charity</a></li><li><a href="../fundraisers/">Animals</a></li><li><a href="../fundraisers/">Disaster relief</a></li><li><a href="../fundraisers/">Community</a></li><li><a href="../fundraisers/">Memorial</a></li><li><a href="../fundraisers/">Children</a></li><li><a href="../fundraisers/">Women and girls</a></li><li><a href="../fundraisers/">Food and hunger</a></li><li><a href="../fundraisers/">Environment</a></li><li><a href="../fundraisers/">Sports</a></li><li><a href="../fundraisers/">Creative and other</a></li></ul></nav>
   <div class="list-grid c3"><article class="card result">
   
   <p class="tags"><span class="tag neutral">SAMPLE, not a real campaign</span> <span class="tag">Creative and other</span> <span class="tag neutral">TEST</span></p>
   <h2><a href="../c/sample-creative-8/">[SAMPLE] Fictional short film printing costs</a></h2>
   <p class="muted mb-0">By Sample Owner 8</p>
   <div><div class="progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Progress toward the goal"><i class="w-0"></i></div><p class="small mt-2 mb-0">₹200 raised of ₹25,000 goal · 0% of goal</p></div>
+  
 </article>
 <article class="card result">
   
@@ -89,6 +92,7 @@
   <h2><a href="../c/sample-memorial-7/">[SAMPLE] Fictional memorial scholarship in memory of nobody</a></h2>
   <p class="muted mb-0">By Sample Owner 7</p>
   <div><div class="progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Progress toward the goal"><i class="w-0"></i></div><p class="small mt-2 mb-0">₹400 raised of ₹60,000 goal · 0% of goal</p></div>
+  
 </article>
 <article class="card result">
   
@@ -96,6 +100,7 @@
   <h2><a href="../c/sample-community-6/">[SAMPLE] Fictional ward playground fix-up</a></h2>
   <p class="muted mb-0">By Sample Owner 6 · Sample Ward</p>
   <div><div class="progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Progress toward the goal"><i class="w-0"></i></div><p class="small mt-2 mb-0">₹300 raised of ₹40,000 goal · 0% of goal</p></div>
+  
 </article>
 <article class="card result">
   
@@ -103,6 +108,7 @@
   <h2><a href="../c/sample-disaster-5/">[SAMPLE] Fictional flood relief kits for a made-up village</a></h2>
   <p class="muted mb-0">By Sample Owner 5 · Sample Village</p>
   <div><div class="progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Progress toward the goal"><i class="w-0"></i></div><p class="small mt-2 mb-0">₹750 raised of ₹80,000 goal · 0% of goal</p></div>
+  
 </article>
 <article class="card result">
   
@@ -110,6 +116,7 @@
   <h2><a href="../c/sample-animals-4/">[SAMPLE] Fictional shelter roof repair for street animals</a></h2>
   <p class="muted mb-0">By Sample Owner 4</p>
   <div><div class="progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Progress toward the goal"><i class="w-0"></i></div><p class="small mt-2 mb-0">₹250 raised of ₹30,000 goal · 0% of goal</p></div>
+  
 </article>
 <article class="card result">
   
@@ -117,6 +124,7 @@
   <h2><a href="../c/sample-ngo-3/">[SAMPLE] Fictional meals programme by a sample trust</a></h2>
   <p class="muted mb-0">By [SAMPLE] Fictional Sunrise Trust</p>
   <div><div class="progress" role="progressbar" aria-valuenow="1" aria-valuemin="0" aria-valuemax="100" aria-label="Progress toward the goal"><i class="w-0"></i></div><p class="small mt-2 mb-0">₹1,000 raised of ₹1,00,000 goal · 1% of goal</p></div>
+  
 </article>
 <article class="card result">
   
@@ -124,6 +132,7 @@
   <h2><a href="../c/sample-education-2/">[SAMPLE] Fictional books for a village school library</a></h2>
   <p class="muted mb-0">By Sample Owner 2</p>
   <div><div class="progress" role="progressbar" aria-valuenow="1" aria-valuemin="0" aria-valuemax="100" aria-label="Progress toward the goal"><i class="w-0"></i></div><p class="small mt-2 mb-0">₹500 raised of ₹50,000 goal · 1% of goal</p></div>
+  
 </article>
 <article class="card result">
   
@@ -131,34 +140,39 @@
   <h2><a href="../c/sample-medical-1/">[SAMPLE] Fictional surgery fund for a made-up patient</a></h2>
   <p class="muted mb-0">By Sample Owner 1 · Sample City</p>
   <div><div class="progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100" aria-label="Progress toward the goal"><i class="w-0"></i></div><p class="small mt-2 mb-0">₹1,500 raised of ₹2,00,000 goal · 0% of goal</p></div>
+  
 </article>
 <article class="card result">
   
   <p class="tags"><span class="tag">Medical</span> <span class="tag neutral">TEST</span></p>
-  <h2><a href="../c/7jkb22e1-surgery-fund-for-a-sandbox-test-osm6c6s5/">Surgery fund for a sandbox test osm6c6s5</a></h2>
+  <h2><a href="../c/3vw78f3f-surgery-fund-for-a-sandbox-test-mwak31xn/">Surgery fund for a sandbox test mwak31xn</a></h2>
   <p class="muted mb-0">By Dev user · Pune</p>
   <div><div class="progress" role="progressbar" aria-valuenow="1" aria-valuemin="0" aria-valuemax="100" aria-label="Progress toward the goal"><i class="w-0"></i></div><p class="small mt-2 mb-0">₹973.45 raised of ₹50,000 goal · 1% of goal</p></div>
+  
 </article>
 <article class="card result">
   
   <p class="tags"><span class="tag">Medical</span> <span class="tag neutral">TEST</span></p>
-  <h2><a href="../c/7eqdkna9-surgery-fund-for-a-sandbox-test-1lv9e15s/">Surgery fund for a sandbox test 1lv9e15s</a></h2>
+  <h2><a href="../c/6jk7skt0-surgery-fund-for-a-sandbox-test-dss91o1q/">Surgery fund for a sandbox test dss91o1q</a></h2>
   <p class="muted mb-0">By Dev user · Pune</p>
   <div><div class="progress" role="progressbar" aria-valuenow="1" aria-valuemin="0" aria-valuemax="100" aria-label="Progress toward the goal"><i class="w-0"></i></div><p class="small mt-2 mb-0">₹973.45 raised of ₹50,000 goal · 1% of goal</p></div>
+  
 </article>
 <article class="card result">
   
   <p class="tags"><span class="tag">Medical</span> <span class="tag neutral">TEST</span></p>
-  <h2><a href="../c/nmwyf7ra-surgery-fund-for-a-sandbox-test-y0rkb0sa/">Surgery fund for a sandbox test y0rkb0sa</a></h2>
+  <h2><a href="../c/7mg5e2xk-surgery-fund-for-a-sandbox-test-pugwvm2m/">Surgery fund for a sandbox test pugwvm2m</a></h2>
   <p class="muted mb-0">By Dev user · Pune</p>
   <div><div class="progress" role="progressbar" aria-valuenow="1" aria-valuemin="0" aria-valuemax="100" aria-label="Progress toward the goal"><i class="w-0"></i></div><p class="small mt-2 mb-0">₹973.45 raised of ₹50,000 goal · 1% of goal</p></div>
+  
 </article>
 <article class="card result">
   
   <p class="tags"><span class="tag">Medical</span> <span class="tag neutral">TEST</span></p>
-  <h2><a href="../c/7v8sd98z-surgery-fund-for-a-sandbox-test-o4beyudc/">Surgery fund for a sandbox test o4beyudc</a></h2>
+  <h2><a href="../c/pzsp4cb0-surgery-fund-for-a-sandbox-test-tix3r7ja/">Surgery fund for a sandbox test tix3r7ja</a></h2>
   <p class="muted mb-0">By Dev user · Pune</p>
   <div><div class="progress" role="progressbar" aria-valuenow="1" aria-valuemin="0" aria-valuemax="100" aria-label="Progress toward the goal"><i class="w-0"></i></div><p class="small mt-2 mb-0">₹973.45 raised of ₹50,000 goal · 1% of goal</p></div>
+  
 </article></div><p class="mt-5"><a class="btn secondary" rel="next" href="../fundraisers/">Show more fundraisers</a></p>
 </div>
 </main>
@@ -168,14 +182,19 @@
     <a href="../how-it-works/">How it works</a><br>
     <a href="../fees/">Fees</a><br>
     <a href="../safety/">Safety</a><br>
+    <a href="../scam-awareness/">Scam awareness</a><br>
     <a href="../content-policy/">Content policy</a><br>
-    <a href="../faq/">FAQ</a>
+    <a href="../faq/">FAQ</a><br>
+    <a href="../help/">Help centre</a>
   </nav>
   <div>
     <a href="../terms/">Terms</a><br>
     <a href="../privacy/">Privacy</a><br>
     <a href="../refund-policy/">Refund policy</a><br>
-    <a href="../grievance/">Grievance contact</a>
+    <a href="../cookie-policy/">Cookie policy</a><br>
+    <a href="../accessibility/">Accessibility</a><br>
+    <a href="../grievance/">Grievance contact</a><br>
+      <a href="../contact/">Contact us</a>
     <p>Legal pages are drafts pending lawyer review.</p>
   </div>
 </div></footer>
